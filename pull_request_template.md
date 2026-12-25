@@ -1,23 +1,23 @@
 <!--
-The title is a Conventional Commit, `type(scope): description`. It becomes the
-squash commit's header, and this description its body. No attribution trailer
-and no model name.
+The title is a Conventional Commit, `type(scope): description`. It becomes the header of the
+squash commit, and this text its body, so take these comments out. Neither names a tool or a
+model as an author.
 -->
 
 ## What changes
 
-<!-- The observable behaviour that differs after this merges. Two or three sentences. -->
-
 ## Why
 
-<!-- The decision or the work item behind it. -->
+## Alternatives
+
+<!-- What else was weighed, when the change adds a dependency or settles a decision. Otherwise take this section out. -->
 
 ## Contracts touched
 
-<!-- An interface, protocol or schema other code relies on, or "none". A change to one bumps its version here. -->
+<!-- Each interface, protocol, schema or setting that something else relies on, with its new version. -->
 
 none
 
-## Evidence
+## How it was tested
 
-<!-- What you observed, not the command you typed. Link the workflow run; say what was skipped and why. -->
+<!-- What ran, on which system, and what it showed. Say what did not run, and what judges it instead. -->
