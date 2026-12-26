@@ -9,4 +9,4 @@ for autoscaling ephemeral CI runners on a single host, without Kubernetes.
 
 ## Get in touch
 
-[www.rhobuild.com](https://www.rhobuild.com) · [contact@rhobuild.com](mailto:contact@rhobuild.com)
+[www.rhobuild.com](https://www.rhobuild.com) · [hi@rhobuild.com](mailto:hi@rhobuild.com)
